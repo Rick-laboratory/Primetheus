@@ -61,4 +61,3 @@ The original project reported about **188 seconds for 10¹² on a Ryzen 9 3950X 
 
 The existing [Server Side Public License](LICENSE) is retained. See [commercial licensing](COMMERCIAL.md) for contact details.
 
-Created by [Rick Armbruster](https://github.com/Rick-laboratory).
